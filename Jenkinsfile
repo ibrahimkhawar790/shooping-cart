@@ -1,10 +1,6 @@
 pipeline {
   agent any
 
-  tools {
-    hudson.plugins.sonar.SonarRunnerInstallation 'sonar-scanner'
-  }
-
   environment {
     DOCKERHUB_IMAGE = 'ibrahim790/shooping-cart'
     SONAR_PROJECT_KEY = 'shooping-cart'
