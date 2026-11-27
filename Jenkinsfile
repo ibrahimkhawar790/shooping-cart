@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   tools {
-    sonar-scanner 'sonar-scanner'
+    sonarRunner 'sonar-scanner'
   }
 
   environment {
