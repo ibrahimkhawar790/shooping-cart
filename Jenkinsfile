@@ -2,7 +2,7 @@ pipeline {
   agent any
 
   tools {
-    sonarRunner 'sonar-scanner'
+    hudson.plugins.sonar.SonarRunnerInstallation 'sonar-scanner'
   }
 
   environment {
