@@ -1,6 +1,10 @@
 pipeline {
   agent any
 
+  tools {
+    sonar-scanner 'sonar-scanner'
+  }
+
   environment {
     DOCKERHUB_IMAGE = 'ibrahim790/shooping-cart'
     SONAR_PROJECT_KEY = 'shooping-cart'
